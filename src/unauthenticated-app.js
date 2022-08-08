@@ -73,7 +73,7 @@ function UnauthenticatedApp() {
       }}
     >
       <Logo width="80" height="80" />
-      <h1>Bookshelf</h1>
+      <h1>Bookapp</h1>
       <div
         css={{
           display: 'grid',
